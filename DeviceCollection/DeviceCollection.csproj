@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>DeviceCollection</RootNamespace>
+    <AssemblyName>DeviceCollection</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- MVVM 工具包：ObservableObject、RelayCommand 等 -->
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <!-- Excel 导出 -->
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+    <!-- 时序数据库 InfluxDB 官方客户端 -->
+    <PackageReference Include="InfluxDB.Client" Version="4.18.0" />
+    <!-- WPF 实时曲线图 -->
+    <PackageReference Include="LiveChartsCore.SkiaSharpView.WPF" Version="2.0.0-rc2" />
+    <!-- 配置与依赖注入 -->
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <!-- MQTT 协议支持 -->
+    <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

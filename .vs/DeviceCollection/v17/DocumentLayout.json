@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Chris_jiang\\source\\repos\\DeviceCollection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B8A464-C46F-459C-B0DE-77D8E046E8D5}|DeviceCollection\\DeviceCollection.csproj|c:\\users\\chris_jiang\\source\\repos\\devicecollection\\devicecollection\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B8A464-C46F-459C-B0DE-77D8E046E8D5}|DeviceCollection\\DeviceCollection.csproj|solutionrelative:devicecollection\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B8A464-C46F-459C-B0DE-77D8E046E8D5}|DeviceCollection\\DeviceCollection.csproj|c:\\users\\chris_jiang\\source\\repos\\devicecollection\\devicecollection\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7B8A464-C46F-459C-B0DE-77D8E046E8D5}|DeviceCollection\\DeviceCollection.csproj|solutionrelative:devicecollection\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Chris_jiang\\source\\repos\\DeviceCollection\\DeviceCollection\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DeviceCollection\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Chris_jiang\\source\\repos\\DeviceCollection\\DeviceCollection\\MainWindow.xaml",
+              "RelativeToolTip": "DeviceCollection\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-10T01:49:24.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Chris_jiang\\source\\repos\\DeviceCollection\\DeviceCollection\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DeviceCollection\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Chris_jiang\\source\\repos\\DeviceCollection\\DeviceCollection\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DeviceCollection\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T01:49:22.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
